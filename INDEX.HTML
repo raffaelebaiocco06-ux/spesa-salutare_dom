@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>corretto uso del DOM</title>
+  </head>
+  <body>
+    <header class="titolo">
+      <h1>LA SPESA SALUTARE</h1>
+      <p>Aiutaci a completare la lista della spesa</p>
+    </header>
+    <main>
+      <div class="fonte">
+        <h2>AGGIUNGI COSA DESIDERI ALLA LISTA:</h2>
+        <p>Puoi cliccare il tasto X sbarrando gli oggetti presi</p>
+      </div>
+      <div class="bordo">
+        <input id="primo" type="text" size="40" maxlength="200" placeholder="scrivi qua quello che desideri" />
+        <button id="sent">Invia</button>
+      </div>
+
+      <ul id="lista"></ul>
+    </main>
+    <footer></footer>
+
+    <script src="./index.js"></script>
+  </body>
+</html>

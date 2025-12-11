@@ -1,0 +1,43 @@
+.titolo {
+  background-image: url("https://www.giuseppehealthy.it/wp-content/uploads/2024/05/articolo-2.jpg");
+  text-shadow: 4cap;
+  height: 300px;
+  padding: 90px;
+  margin-top: 40px;
+  margin-left: 30px;
+  margin-right: 30px;
+  font-size: 40px;
+  text-align: center;
+  color: white;
+}
+main {
+  padding: 40px;
+  margin-top: 40px;
+  margin-left: 30px;
+  margin-right: 30px;
+  background-color: bisque;
+}
+.barrato {
+  text-decoration: line-through;
+}
+.fonte {
+  font-family: sans-serif;
+}
+
+#primo {
+  border: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  padding: 10px 20px;
+
+  height: 20px;
+  border-radius: 10px;
+  size: 100;
+}
+#sent {
+  border: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  background-color: azure;
+  border-radius: 10%;
+  font-size: 15px;
+  padding: 10px;
+}
